@@ -56,7 +56,7 @@ I'm a full-stack developer who builds complete web applications end to end: resp
 
 | Project | Description | Tech |
 |---|---|---|
-| [👤 Portfolio](https://github.com/shloksuthar0307-sketch/potfolio-1) | Personal responsive portfolio website | HTML · CSS · JavaScript |
+| [👤 Portfolio](https://github.com/shloksuthar0307-sketch/potfolio) | Personal responsive portfolio website | HTML · CSS · JavaScript |
 
 ---
 
