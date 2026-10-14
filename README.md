@@ -86,7 +86,4 @@ I'm a full-stack developer who builds complete web applications end to end: resp
 <img src="https://streak-stats.demolab.com/?user=shloksuthar0307-sketch&theme=dark&hide_border=false" width="60%" />
 </div>
 
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=shloksuthar0307-sketch&icon=4&color=4" />
-</p>
-	
+
