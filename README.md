@@ -81,8 +81,8 @@ I'm a full-stack developer who builds complete web applications end to end: resp
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shloksuthar0307-sketch&theme=dark&hide_border=false&layout=compact" width="30%" />
 </div> 
 
-<div align="center">
+<!-- <div align="center">
 <img src="https://streak-stats.demolab.com/?user=shloksuthar0307-sketch&theme=dark&hide_border=false" width="60%" />
-</div>
+</div> -->
 
 
